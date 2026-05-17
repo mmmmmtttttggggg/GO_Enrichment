@@ -1,0 +1,14 @@
+data/hg38.fa
+data/hg38.fa.gz
+data/hg38.fa.fai
+data/hg38.genome
+hg38.fa
+hg38.fa.gz
+hg38.fa.fai
+hg38.genome
+human_gene_annotation.tsv.gz
+data/human_gene_annotation.tsv.gz
+promoter_sequences.fa
+__pycache__/
+.Rhistory
+.RData
